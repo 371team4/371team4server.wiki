@@ -7,7 +7,7 @@ Each of these components has it is own logic and validation mechanism. There is 
 The server during development produces a large amount of logs to help developers debug and understand the code. Also the API response have an associated stack trace while in development. 
 
 ## Overview of architecture
-![](https://drive.google.com/open?id=1kuvN-eahUhPCNGNJGm_3szIPPS9Z-8J1)
+![](https://github.com/371team4/371team4server/blob/issue/refactor-code-base/Server%20Diagram.png)
 The server has a single entry point which `index.js`; this entry points starts the express server, populates the database if needed, and initializes the routes for the API. 
 The routes for the server are defined in `index.routes.js`. 
 Each database model has the following: 
