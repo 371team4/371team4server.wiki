@@ -21,7 +21,7 @@ Each database model has the following:
 * Controller
   * The controller is the only module that can modify the model 
   * The routes rely on the controller to handle, respond to the requests, and manipulate the model
----
+
 ## Misc
 * The server is configured using a `.env` (dot)env file which specifies:
   * Type of environment, one of [`development`, `test`, `production`]
